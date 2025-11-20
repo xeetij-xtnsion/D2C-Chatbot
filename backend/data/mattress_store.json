@@ -1,0 +1,74 @@
+{
+  "brand": {
+    "name": "CloudNest Sleep",
+    "support_email": "support@cloudnest.com",
+    "return_policy_days": 100,
+    "return_policy": "We offer a 100-night risk-free trial. If you don't love it, we pick it up and issue a refund.",
+    "shipping_policy": "Free shipping across US & Canada. Dispatch in 1-2 business days."
+  },
+  "products": [
+    {
+      "id": "m1",
+      "name": "CloudNest Essential",
+      "category": "Foam",
+      "firmness": "Medium",
+      "thickness_in": 10,
+      "best_for": ["side sleepers", "guest rooms"],
+      "price_usd": 499,
+      "sizes": ["Twin", "Full", "Queen", "King"],
+      "materials": ["3-layer foam", "breathable cover"],
+      "description": "Comfortable all-foam mattress for everyday sleepers."
+    },
+    {
+      "id": "m2",
+      "name": "CloudNest Ortho",
+      "category": "Hybrid",
+      "firmness": "Medium-firm",
+      "thickness_in": 12,
+      "best_for": ["back pain", "back sleepers", "hot sleepers"],
+      "price_usd": 799,
+      "sizes": ["Full", "Queen", "King"],
+      "materials": ["pocket coils", "cooling foam", "zoned support"],
+      "description": "Hybrid mattress with zoned support, great for back support."
+    },
+    {
+      "id": "m3",
+      "name": "CloudNest Luxe Cool",
+      "category": "Hybrid",
+      "firmness": "Medium",
+      "thickness_in": 13,
+      "best_for": ["hot sleepers", "couples"],
+      "price_usd": 999,
+      "sizes": ["Queen", "King"],
+      "materials": ["cooling phase-change cover", "airflow foam", "pocket coils"],
+      "description": "Cooling hybrid with airflow layers and motion isolation."
+    }
+  ],
+  "customers": [
+    {
+      "email": "xeetij@xtnsion.ai",
+      "name": "Xeetij",
+      "orders": [
+        {
+          "order_number": "CN-1001",
+          "status": "Shipped",
+          "shipping_address": "24 Park Ave, New York, NY",
+          "items": [
+            {
+              "product_id": "m1",
+              "name": "CloudNest Ortho",
+              "size": "Queen"
+            }
+          ],
+          "tracking": {
+            "carrier": "UPS",
+            "tracking_id": "1Z999AA10123456784",
+            "eta": "2025-11-02"
+          },
+          "allow_address_change": false
+        }
+      ]
+    }
+  ]
+}
+

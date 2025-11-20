@@ -1,0 +1,243 @@
+
+
+{
+  "version": "1.0.0",
+  "brand": {
+    "name": "Sleepease Mattresses",
+    "currency": "USD",
+    "support_email": "support@sleepease.test",
+    "support_phone": "+1-555-013-9999",
+    "return_window_days": 100,
+    "default_shipping_days": 5
+  },
+  "products": [
+    {
+      "id": "mattress_cloudsoft",
+      "name": "CloudSoft Memory Foam",
+      "slug": "cloudsoft-memory-foam",
+      "category": "mattress",
+      "type": "memory_foam",
+      "description": "Plush, pressure-relieving memory foam mattress ideal for side sleepers and people with shoulder/hip pressure.",
+      "firmness": "soft",
+      "best_for": ["side_sleepers", "pressure_relief", "couples"],
+      "not_for": ["very_hot_sleepers"],
+      "height_in": 12,
+      "cooling": {
+        "has_cooling": true,
+        "tech": ["gel-infused top layer", "breathable knit cover"],
+        "notes": "okay for mildly warm sleepers, not for very hot climates"
+      },
+      "materials": [
+        {"layer": 1, "name": "Breathable knit cover", "thickness_in": 1},
+        {"layer": 2, "name": "3\" gel-infused memory foam", "thickness_in": 3},
+        {"layer": 3, "name": "2\" transition foam", "thickness_in": 2},
+        {"layer": 4, "name": "6\" high-density base foam", "thickness_in": 6}
+      ],
+      "sizes": [
+        {"size": "twin", "price": 549},
+        {"size": "full", "price": 699},
+        {"size": "queen", "price": 799},
+        {"size": "king", "price": 999}
+      ],
+      "stock_status": "in_stock",
+      "returns": {
+        "eligible": true,
+        "window_days": 100,
+        "notes": "pickup arranged in metro areas"
+      },
+      "warranty": {
+        "years": 10,
+        "coverage": ["sagging over 1.5\"", "manufacturing defects"]
+      },
+      "faq": [
+        {
+          "q": "Is this good for side sleepers?",
+          "a": "Yes. CloudSoft was designed to relieve pressure at shoulders and hips."
+        },
+        {
+          "q": "Does it work on adjustable bases?",
+          "a": "Yes, it is compatible with adjustable and platform bases."
+        }
+      ],
+      "tags": ["plush", "pressure-relief", "memory-foam"],
+      "upsell": [
+        {
+          "type": "pillow",
+          "sku": "cooling_pillow_standard",
+          "reason": "People who buy CloudSoft often run warm around the neck."
+        }
+      ]
+    },
+    {
+      "id": "mattress_orthoalign",
+      "name": "OrthoAlign Hybrid",
+      "slug": "orthoalign-hybrid",
+      "category": "mattress",
+      "type": "hybrid",
+      "description": "Medium-firm hybrid with zoned support ideal for back and combo sleepers, and people with mild back pain.",
+      "firmness": "medium-firm",
+      "best_for": ["back_sleepers", "combo_sleepers", "back_pain"],
+      "not_for": ["people_who_want_ultra_plush"],
+      "height_in": 13,
+      "cooling": {
+        "has_cooling": true,
+        "tech": ["airflow pocketed coils", "phase-change cover"],
+        "notes": "better cooling than memory foam models"
+      },
+      "materials": [
+        {"layer": 1, "name": "Cool-touch cover", "thickness_in": 1},
+        {"layer": 2, "name": "2\" adaptive comfort foam", "thickness_in": 2},
+        {"layer": 3, "name": "1\" lumbar gel layer", "thickness_in": 1},
+        {"layer": 4, "name": "8\" pocketed coils (zoned)", "thickness_in": 8},
+        {"layer": 5, "name": "1\" stabilizing base foam", "thickness_in": 1}
+      ],
+      "sizes": [
+        {"size": "twin", "price": 699},
+        {"size": "full", "price": 899},
+        {"size": "queen", "price": 1099},
+        {"size": "king", "price": 1299}
+      ],
+      "stock_status": "in_stock",
+      "returns": {
+        "eligible": true,
+        "window_days": 120,
+        "notes": "recommended trial: at least 30 nights"
+      },
+      "warranty": {
+        "years": 12,
+        "coverage": ["coil failure", "sagging over 1.5\""]
+      },
+      "faq": [
+        {
+          "q": "Is OrthoAlign good for lower back pain?",
+          "a": "Yes, the zoned coil unit and lumbar gel layer are meant to keep hips supported."
+        }
+      ],
+      "tags": ["hybrid", "cooling", "back-support"],
+      "upsell": [
+        {
+          "type": "protector",
+          "sku": "waterproof_mattress_protector",
+          "reason": "Protect the coil unit and keep the trial valid."
+        }
+      ]
+    },
+    {
+      "id": "mattress_breezecool",
+      "name": "BreezeCool Latex",
+      "slug": "breezecool-latex",
+      "category": "mattress",
+      "type": "latex",
+      "description": "Naturally breathable, medium-feel latex mattress for hot sleepers and people who don’t like the stuck-in-the-bed foam feel.",
+      "firmness": "medium",
+      "best_for": ["hot_sleepers", "combo_sleepers", "people_who_like_bounce"],
+      "not_for": ["people_who_want_ultra_soft"],
+      "height_in": 11,
+      "cooling": {
+        "has_cooling": true,
+        "tech": ["ventilated latex", "organic cotton cover"],
+        "notes": "best option in this catalog for hot sleepers"
+      },
+      "materials": [
+        {"layer": 1, "name": "Organic cotton cover", "thickness_in": 1},
+        {"layer": 2, "name": "2\" Talalay latex comfort layer", "thickness_in": 2},
+        {"layer": 3, "name": "2\" Dunlop latex support layer", "thickness_in": 2},
+        {"layer": 4, "name": "6\" recycled base foam", "thickness_in": 6}
+      ],
+      "sizes": [
+        {"size": "twin", "price": 799},
+        {"size": "full", "price": 999},
+        {"size": "queen", "price": 1199},
+        {"size": "king", "price": 1399}
+      ],
+      "stock_status": "limited",
+      "returns": {
+        "eligible": true,
+        "window_days": 90,
+        "notes": "latex mattresses can feel firmer in cold rooms"
+      },
+      "warranty": {
+        "years": 15,
+        "coverage": ["latex cracking", "sagging over 1\""]
+      },
+      "faq": [
+        {
+          "q": "Does it sleep hot?",
+          "a": "No, latex is the coolest material in our lineup."
+        }
+      ],
+      "tags": ["latex", "cooling", "natural"],
+      "upsell": [
+        {
+          "type": "pillow",
+          "sku": "latex_pillow",
+          "reason": "People who like latex mattresses often prefer latex pillows too."
+        }
+      ]
+    },
+    {
+      "id": "mattress_budget",
+      "name": "Everyday Essential",
+      "slug": "everyday-essential",
+      "category": "mattress",
+      "type": "foam",
+      "description": "Entry-level supportive foam mattress for guest rooms, teens, or budget-focused buyers.",
+      "firmness": "medium",
+      "best_for": ["guest_rooms", "budget_buyers"],
+      "not_for": ["heavy_sleepers_over_250lbs"],
+      "height_in": 8,
+      "cooling": {
+        "has_cooling": false,
+        "tech": [],
+        "notes": "works best with breathable protector"
+      },
+      "materials": [
+        {"layer": 1, "name": "Poly knit cover", "thickness_in": 1},
+        {"layer": 2, "name": "2\" comfort foam", "thickness_in": 2},
+        {"layer": 3, "name": "5\" support foam", "thickness_in": 5}
+      ],
+      "sizes": [
+        {"size": "twin", "price": 299},
+        {"size": "full", "price": 379},
+        {"size": "queen", "price": 449},
+        {"size": "king", "price": 599}
+      ],
+      "stock_status": "in_stock",
+      "returns": {
+        "eligible": true,
+        "window_days": 30,
+        "notes": "boxed delivery only"
+      },
+      "warranty": {
+        "years": 5,
+        "coverage": ["manufacturing defects"]
+      },
+      "faq": [],
+      "tags": ["budget", "foam"],
+      "upsell": [
+        {
+          "type": "bundle",
+          "sku": "starter_bedding_bundle",
+          "reason": "Great for people setting up a new room."
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "id": "shipping_time",
+      "question": "How long does shipping take?",
+      "answer": "Most orders ship in 3-5 business days within the US."
+    },
+    {
+      "id": "trial_period",
+      "question": "Do you offer a trial?",
+      "answer": "Yes, most mattresses include a 100-night trial. We ask that you try it for at least 30 nights."
+    },
+    {
+      "id": "returns_process",
+      "question": "How do returns work?",
+      "answer": "Contact support with your order number. We'll schedule a pickup or drop-off depending on your location."
+    }
+  ]
+}
